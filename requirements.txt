@@ -1,0 +1,35 @@
+# Data Layer
+pandas
+numpy
+scikit-learn
+
+# Baseline Models
+xgboost
+lightgbm
+
+# Deep Learning
+torch
+torchvision
+
+# Experiment Tracking
+mlflow
+wandb
+
+# Model Export
+onnx
+onnxruntime
+skl2onnx
+
+# API Serving
+fastapi
+uvicorn
+pydantic
+
+# Distributed Computing
+ray[default]
+
+# Utilities
+matplotlib
+seaborn
+joblib
+python-dotenv

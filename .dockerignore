@@ -1,0 +1,11 @@
+venv/
+data/
+docs/
+notebooks/
+mlruns/
+tests/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+README.md
